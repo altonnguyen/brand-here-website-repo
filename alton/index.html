@@ -1,71 +1,29 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Alton Nguyen — Brand Here</title>
-<meta name="description" content="Digital contact card for Alton Nguyen, Founder & Managing Director, Brand Here.">
-<meta name="theme-color" content="#F3F0E8">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alton Nguyen — Brand Here &amp; Nu Skin</title>
+<meta name="description" content="Connect with Alton Nguyen — Brand Here & Nu Skin. Save contact details or share the digital namecard.">
 <link rel="canonical" href="https://brandhere.co/alton/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:title" content="Alton Nguyen — Brand Here &amp; Nu Skin"><meta property="og:image" content="https://brandhere.co/alton/namecard-2026.webp">
+<meta name="theme-color" content="#f5f2ed">
 <style>
-:root{--carbon:#2D2926;--signal:#FF120D;--ivory:#F3F0E8;--bone:#D6D2C4;--display:'Playfair Display',Georgia,serif;--body:'Manrope',Arial,sans-serif}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--ivory);color:var(--carbon)}body{font-family:var(--body);-webkit-font-smoothing:antialiased}
-main{min-height:100svh;display:grid;place-items:center;padding:24px}.shell{width:min(100%,540px)}
-.card{position:relative;min-height:820px;padding:46px 40px 38px;border:1px solid rgba(45,41,38,.15);background:#fff;box-shadow:0 28px 80px rgba(45,41,38,.08)}
-.logo{display:block;width:min(100%,405px);height:auto;margin-bottom:78px}h1{margin:0;font:500 clamp(42px,11vw,62px)/.92 var(--display);letter-spacing:-.025em;text-transform:uppercase}.role{margin:12px 0 0;font:400 17px/1.45 var(--body)}
-.rule{width:54px;height:2px;margin:31px 0;background:var(--signal)}.territory{font:600 11px/1.55 var(--body);letter-spacing:.13em;text-transform:uppercase}
-.contact{margin-top:38px;display:grid;gap:10px;font:400 15px/1.4 var(--body)}.contact a{color:inherit;text-decoration:none}.qr-wrap{margin-top:45px;display:grid;grid-template-columns:184px 1fr;gap:25px;align-items:end}.qr{width:184px;height:184px;padding:5px;background:#fff}.qr img{width:100%;height:100%;display:block;image-rendering:pixelated}.scan{font:500 12px/1.55 var(--body)}.scan strong{display:block;font-size:13px;letter-spacing:.04em}.scan span{color:#756f69}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}button,a.btn{appearance:none;border:1px solid var(--carbon);background:var(--carbon);color:var(--ivory);padding:14px 16px;font:600 12px/1 var(--body);letter-spacing:.04em;text-align:center;text-decoration:none;cursor:pointer}button.alt,a.btn.alt{background:transparent;color:var(--carbon)}.subactions{display:flex;justify-content:center;gap:18px;margin-top:15px;font-size:12px}.subactions a{color:inherit}
-.note{margin:16px auto 0;max-width:470px;color:#756f69;font:400 11px/1.55 var(--body);text-align:center}@media(max-width:480px){main{padding:0}.card{min-height:100svh;border:0;box-shadow:none;padding:34px 24px}.logo{margin-bottom:58px}.qr-wrap{grid-template-columns:1fr;gap:12px}.qr{width:220px;height:220px;padding:0}}
-</style>
-</head>
-<body>
-<main><div class="shell">
-<section class="card" id="card">
-<img class="logo" src="../images/homepage-2026/brand-here-master-color.svg" alt="Brand Here">
-<h1>ALTON NGUYEN</h1>
-<p class="role">Founder &amp; Managing Director</p>
-<div class="rule"></div>
-<div class="territory">BRAND &amp; MARKETING × BUSINESS ADAPTATION</div>
-<div class="contact">
-<a href="mailto:alton@brandhere.co">alton@brandhere.co</a>
-<a href="tel:+84767459331">+84 767 459 331</a>
-<a href="https://brandhere.co/">brandhere.co</a>
-<span>Ho Chi Minh City, Vietnam</span>
-</div>
-<div class="qr-wrap">
-<div class="qr" aria-label="QR code containing Alton Nguyen vCard"><img src="qr-vcard-direct.svg" alt="Scan to add Alton Nguyen to contacts"></div>
-<div class="scan"><strong>SCAN TO SAVE CONTACT</strong><span>Embedded vCard. Works independently of the website.</span></div>
-</div>
-</section>
-<div class="actions">
-<a class="btn" href="alton-nguyen.vcf" download="Alton-Nguyen.vcf">Save Contact</a>
-<button class="alt" id="shareCard" type="button">Share Namecard</button>
-</div>
-<div class="subactions"><a href="https://www.linkedin.com/in/nguyenanhtuan278">LinkedIn</a><a href="https://brandhere.co/">Brand Here</a></div>
-<p class="note">For iPhone-to-iPhone sharing, set this contact as your My Card and use Apple NameDrop. For an NFC card or tag, encode https://brandhere.co/alton/.</p>
-</div></main>
-<script>
-document.getElementById('shareCard').addEventListener('click', async () => {
-  const url = 'Alton-Nguyen-Brand-Here-Share-1080x1920.png';
-  try {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error('Share image unavailable');
-    const file = new File([await response.blob()], url, {type: 'image/png'});
-    if (navigator.canShare?.({files: [file]})) {
-      await navigator.share({files: [file], title: 'Alton Nguyen — Brand Here'});
-      return;
-    }
-    const link = document.createElement('a');
-    link.href = url; link.download = url; link.click();
-  } catch (error) {
-    if (error.name === 'AbortError') return;
-    const link = document.createElement('a');
-    link.href = url; link.download = url; link.click();
-  }
+*{box-sizing:border-box}body{margin:0;background:#f5f2ed;color:#3c2d20;font-family:Arial,sans-serif}
+main{max-width:600px;margin:0 auto;padding:20px 16px 32px}.card{display:block;width:100%;height:auto}
+.actions{display:flex;gap:12px;margin:18px 0}.actions>*{flex:1;padding:15px 8px;border:1px solid #49382b;border-radius:3px;font:16px Arial;text-align:center;text-decoration:none;background:transparent;color:#49382b;cursor:pointer}.actions>a{background:#49382b;color:#fff}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;font-size:14px}.links a{color:inherit}
+@media(max-width:480px){main{padding:0 0 24px}.actions,.links{margin-left:16px;margin-right:16px}}
+</style></head><body><main>
+<img class="card" src="namecard-2026.webp" width="1070" height="1470" alt="Alton Nguyen · Nguyễn Anh Tuấn. Brand Here | Nu Skin Business. +84 767 459 331. alton@brandhere.co. Ho Chi Minh City, Vietnam. Building Brands. Building Businesses. Connecting People. QR code to save contact.">
+<div class="actions"><a href="alton-nguyen.vcf" download="Alton-Nguyen.vcf">Save Contact</a><button id="share" type="button">Share Namecard</button></div>
+<nav class="links" aria-label="Contact links"><a href="tel:+84767459331">Call</a><a href="mailto:alton@brandhere.co">Email</a><a href="https://brandhere.co/">brandhere.co</a><a href="namecard-2026.webp" download>Download image</a><a href="https://www.linkedin.com/in/nguyenanhtuan278">LinkedIn</a></nav>
+</main><script>
+document.getElementById('share').addEventListener('click',async()=>{
+ try{
+  const response=await fetch('namecard-2026.webp');
+  if(!response.ok)throw new Error('Image unavailable');
+  const file=new File([await response.blob()],'Alton-Nguyen.webp',{type:'image/webp'});
+  if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'Alton Nguyen — Brand Here & Nu Skin'});return}
+  if(navigator.share){await navigator.share({title:'Alton Nguyen — Brand Here & Nu Skin',url:'https://brandhere.co/alton/'});return}
+ }catch(error){if(error.name==='AbortError')return}
+ const a=document.createElement('a');a.href='namecard-2026.webp';a.download='Alton-Nguyen.webp';a.click();
 });
-</script>
-</body></html>
+</script></body></html>

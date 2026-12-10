@@ -20,20 +20,22 @@
 
   var isVi = document.documentElement.lang === "vi";
   var LABEL_ON = isVi ? "ÂM THANH" : "SOUND";
+  var AI_CREDIT = isVi ? "Nhạc tạo bằng AI" : "Soundtrack created with AI";
 
   function injectStyle() {
     var css = [
       ".bh-sound-toggle{position:fixed;z-index:60;right:22px;bottom:calc(22px + env(safe-area-inset-bottom));",
-      "display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;",
-      "background:#2D2926;color:#F3F0E8;border:1px solid rgba(243,240,232,.28);",
+      "display:inline-grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;row-gap:4px;padding:9px 13px;border-radius:999px;",
+      "background:#151515;color:#FFFFFF;border:1px solid rgba(255,255,255,.28);",
       "font:600 11px/1 Manrope,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;",
       "cursor:pointer;transition:border-color .2s ease,transform .2s ease;}",
-      ".bh-sound-toggle:hover{transform:translateY(-2px);border-color:#E03C31;}",
-      ".bh-sound-toggle:focus-visible{outline:2px solid #E03C31;outline-offset:3px;}",
-      ".bh-sound-toggle>span:not(.bh-sound-dot){color:#F3F0E8!important;opacity:1!important;}",
-      ".bh-sound-toggle .bh-sound-dot{font-size:13px;line-height:1;color:#E03C31;}",
-      ".bh-sound-toggle[aria-pressed=\"true\"] .bh-sound-dot{color:#E03C31;}",
-      "@media (max-width:640px){.bh-sound-toggle{top:calc(76px + env(safe-area-inset-top));right:12px;bottom:auto;padding:8px 11px;font-size:9px;}}",
+      ".bh-sound-toggle:hover{transform:translateY(-2px);border-color:#FF120D;}",
+      ".bh-sound-toggle:focus-visible{outline:2px solid #FF120D;outline-offset:3px;}",
+      ".bh-sound-toggle>span:not(.bh-sound-dot){color:#FFFFFF!important;opacity:1!important;}",
+      ".bh-sound-toggle .bh-sound-dot{font-size:13px;line-height:1;color:#FF120D;}",
+      ".bh-sound-toggle[aria-pressed=\"true\"] .bh-sound-dot{color:#FF120D;}",
+      ".bh-sound-credit{grid-column:1/-1;text-transform:none;letter-spacing:0;line-height:1.2;font-size:10px;font-weight:500;text-align:left;}",
+      "@media (max-width:640px){.bh-sound-toggle{right:12px;bottom:calc(14px + env(safe-area-inset-bottom));padding:8px 10px;font-size:10px;}}",
       "@media print{.bh-sound-toggle{display:none;}}"
     ].join("");
     var style = document.createElement("style");
@@ -65,6 +67,12 @@
     label.textContent = LABEL_ON;
     btn.appendChild(label);
     btn.appendChild(dot);
+    var credit = document.createElement("span");
+    credit.id = "bhSoundCredit";
+    credit.className = "bh-sound-credit";
+    credit.textContent = AI_CREDIT;
+    btn.appendChild(credit);
+    btn.setAttribute("aria-describedby", credit.id);
 
     document.body.appendChild(audio);
     document.body.appendChild(btn);

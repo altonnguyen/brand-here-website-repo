@@ -7,9 +7,9 @@ Brand Here began in 2015 as an integrated marketing communications agency. This 
 ## Company and contact
 
 - [Company, services and FAQ (English)](https://brandhere.co/company): Business identity, services, priority sectors, documented evidence and contact.
-- [Công ty, năng lực và câu hỏi (Tiếng Việt)](https://brandhere.co/vi/company): Vietnamese company overview and evidence.
+- [Company, capabilities and FAQ (Vietnamese)](https://brandhere.co/vi/company): Vietnamese company overview and evidence.
 - [Contact](https://brandhere.co/contact): Business enquiries at hello@brandhere.co.
-- [Liên hệ](https://brandhere.co/vi/contact): Biểu mẫu và email liên hệ.
+- [Contact (Vietnamese)](https://brandhere.co/vi/contact): Contact form and email.
 - [Sitemap](https://brandhere.co/sitemap.xml): Canonical public page URLs in English and Vietnamese.
 
 ## Services and approach
@@ -17,26 +17,26 @@ Brand Here began in 2015 as an integrated marketing communications agency. This 
 - [Brand & Marketing](https://brandhere.co/market-brand): Brand strategy, communications, PR, production and commercial connections.
 - [Business Adaptation](https://brandhere.co/adaptation): Workflows, commercial data, decisions, AI adoption and capability transfer.
 - [ADAPT method](https://brandhere.co/approach): Diagnostic, Blueprint, Sprint and Embed.
-- [Thương hiệu & Marketing](https://brandhere.co/vi/market-brand)
-- [Thích ứng doanh nghiệp](https://brandhere.co/vi/adaptation)
-- [Phương pháp ADAPT](https://brandhere.co/vi/approach)
+- [Brand & Marketing (Vietnamese)](https://brandhere.co/vi/market-brand)
+- [Business Adaptation (Vietnamese)](https://brandhere.co/vi/adaptation)
+- [ADAPT method (Vietnamese)](https://brandhere.co/vi/approach)
 
 ## Priority sectors
 
 - [Life Sciences](https://brandhere.co/life-sciences): Pharmaceutical and healthcare marketing and commercial operations.
 - [Education](https://brandhere.co/education): Education marketing and student recruitment communications.
-- [Dược phẩm & Y tế](https://brandhere.co/vi/life-sciences)
-- [Giáo dục](https://brandhere.co/vi/education)
+- [Life Sciences (Vietnamese)](https://brandhere.co/vi/life-sciences)
+- [Education (Vietnamese)](https://brandhere.co/vi/education)
 
 ## Published case evidence
 
 - [Commercial Pulse](https://brandhere.co/case-commercial-pulse): Distributor sales data reconciliation. 115,758 transactions mapped, 100% mapping coverage and zero financial variance on the validated dataset only.
 - [Roche Diagnostics](https://brandhere.co/case-roche-diagnostics): Corporate culture film featuring employees.
 - [ISB / Western Sydney University MBA](https://brandhere.co/case-education-mba): Recruitment communications through PR and digital; not a documented enrolment uplift.
-- [Thực Hiện Ước Mơ](https://brandhere.co/case-education-editorial): 117 articles over four months for an education competition.
+- [Thuc Hien Uoc Mo](https://brandhere.co/case-education-editorial): 117 articles over four months for an education competition.
 - [AIA Vietnam (portfolio case)](https://brandhere.co/work#aia): Great Place to Work media programme; six days to prepare.
 - [Commercial Pulse (VI)](https://brandhere.co/vi/case-commercial-pulse)
 - [Roche Diagnostics (VI)](https://brandhere.co/vi/case-roche-diagnostics)
 - [MBA (VI)](https://brandhere.co/vi/case-education-mba)
-- [Thực Hiện Ước Mơ (VI)](https://brandhere.co/vi/case-education-editorial)
+- [Thuc Hien Uoc Mo (VI)](https://brandhere.co/vi/case-education-editorial)
 - [AIA Vietnam (VI)](https://brandhere.co/vi/work#aia)
